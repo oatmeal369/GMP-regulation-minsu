@@ -1,0 +1,71 @@
+name: Auto-Check GMP Guidelines & ICH Updates
+
+on:
+  schedule:
+    # 매주 월요일 00:00 UTC (한국시간 09:00) 자동 실행
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check-updates:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: Python 환경 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 의존성 설치
+        run: pip install -r requirements.txt
+
+      - name: GMP 링크 및 ICH 신규 PDF 점검 실행
+        run: python scripts/check_updates.py
+
+      - name: 변경 사항 확인 및 커밋
+        id: commit_step
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ -n "$(git status --porcelain data/)" ]]; then
+            git add data/guidelines.json data/update_report.txt
+            git commit -m "chore: update GMP link status report ($(date -u +'%Y-%m-%d'))"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 변경·오류·신규 ICH 후보 발견 시 Issue 자동 생성
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const data = JSON.parse(fs.readFileSync('data/guidelines.json', 'utf8'));
+            const report = fs.readFileSync('data/update_report.txt', 'utf8');
+            const meta = data.meta || {};
+            const hasAlerts =
+              (meta.changed_count || 0) > 0 ||
+              (meta.check_needed_count || 0) > 0 ||
+              (meta.new_ich_candidates || []).length > 0;
+
+            if (!hasAlerts) {
+              console.log('No alerts detected. Skipping issue creation.');
+              return;
+            }
+
+            const title = `[GMP 자동 점검] ${meta.last_checked} — 변경 ${meta.changed_count} / 확인필요 ${meta.check_needed_count} / 신규ICH ${(meta.new_ich_candidates || []).length}`;
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title,
+              body: `주간 자동 점검에서 검토가 필요한 항목이 감지되었습니다.\n\n\`\`\`text\n${report}\n\`\`\`\n\n> 공공기관 사이트의 일시적 봇 차단으로 \`check_needed\`가 표시될 수 있으므로 실제 브라우저에서 열어 확인하세요.`
+            });

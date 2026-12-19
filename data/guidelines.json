@@ -3,21 +3,10 @@
     "portal_name": "GMP 규제·가이드라인 통합 포털",
     "last_checked": "2026-12-19",
     "total_items": 116,
-    "ok_count": 116,
+    "ok_count": 55,
     "changed_count": 0,
     "check_needed_count": 0,
-    "new_ich_candidates": [],
-    "counts_by_authority": {
-      "국내 법령·별표": 5,
-      "식약처 고시·안내서": 6,
-      "ICH-Q (품질)": 28,
-      "EU GMP": 8,
-      "미국 FDA": 8,
-      "PIC/S·WHO": 6,
-      "ICH-S (안전성·비임상)": 16,
-      "ICH-E (유효성·임상)": 23,
-      "ICH-M (복합·공통)": 16
-    }
+    "new_ich_candidates": []
   },
   "items": [
     {
@@ -1724,9 +1713,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"21ef8-5a1a96b1f97b3\"",
+      "last_modified": "Wed, 25 Mar 2020 08:11:42 GMT",
+      "content_length": "139000"
     },
     {
       "id": "ich-s1b-r1",
@@ -1752,9 +1741,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"a81f3-5e6073413263f\"",
+      "last_modified": "Fri, 12 Aug 2022 08:38:16 GMT",
+      "content_length": "688627"
     },
     {
       "id": "ich-s1c-r2",
@@ -1780,9 +1769,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"289b9-5a5ec68112c03\"",
+      "last_modified": "Mon, 18 May 2020 13:47:40 GMT",
+      "content_length": "166329"
     },
     {
       "id": "ich-s2-r1",
@@ -1808,9 +1797,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"5ed78-5a1a9956dad34\"",
+      "last_modified": "Wed, 25 Mar 2020 08:23:32 GMT",
+      "content_length": "388472"
     },
     {
       "id": "ich-s3a",
@@ -1836,9 +1825,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"28678-5883306bfac78\"",
+      "last_modified": "Mon, 06 May 2019 07:27:01 GMT",
+      "content_length": "165496"
     },
     {
       "id": "ich-s3b",
@@ -1864,9 +1853,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"176a5-588331307e718\"",
+      "last_modified": "Mon, 06 May 2019 07:30:27 GMT",
+      "content_length": "95909"
     },
     {
       "id": "ich-s4",
@@ -1891,9 +1880,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"17d7e-5883316ba0bd9\"",
+      "last_modified": "Mon, 06 May 2019 07:31:29 GMT",
+      "content_length": "97662"
     },
     {
       "id": "ich-s5-r3",
@@ -1919,9 +1908,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"f019c-59ed9a5554079\"",
+      "last_modified": "Tue, 18 Feb 2020 13:28:22 GMT",
+      "content_length": "983452"
     },
     {
       "id": "ich-s6-r1",
@@ -1947,9 +1936,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"4249a-588336b19f70c\"",
+      "last_modified": "Mon, 06 May 2019 07:55:05 GMT",
+      "content_length": "271514"
     },
     {
       "id": "ich-s7a",
@@ -1975,9 +1964,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"2b1be-588371337f856\"",
+      "last_modified": "Mon, 06 May 2019 12:16:50 GMT",
+      "content_length": "176574"
     },
     {
       "id": "ich-s7b",
@@ -2003,9 +1992,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"3281d-588371630ecfc\"",
+      "last_modified": "Mon, 06 May 2019 12:17:40 GMT",
+      "content_length": "206877"
     },
     {
       "id": "ich-s8",
@@ -2030,9 +2019,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"206f0-58c215cec0963\"",
+      "last_modified": "Tue, 25 Jun 2019 08:03:24 GMT",
+      "content_length": "132848"
     },
     {
       "id": "ich-s9",
@@ -2057,9 +2046,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"1a96a-5883720a00d81\"",
+      "last_modified": "Mon, 06 May 2019 12:20:35 GMT",
+      "content_length": "108906"
     },
     {
       "id": "ich-s10",
@@ -2085,9 +2074,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"425ef-58837410d87e2\"",
+      "last_modified": "Mon, 06 May 2019 12:29:39 GMT",
+      "content_length": "271855"
     },
     {
       "id": "ich-s11",
@@ -2113,9 +2102,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"825b8-5a33d8650769f\"",
+      "last_modified": "Tue, 14 Apr 2020 10:18:45 GMT",
+      "content_length": "533944"
     },
     {
       "id": "ich-s12",
@@ -2141,9 +2130,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"53dbe-5f71906ef12ab\"",
+      "last_modified": "Fri, 17 Mar 2023 14:02:26 GMT",
+      "content_length": "343486"
     },
     {
       "id": "ich-e1",
@@ -2168,9 +2157,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"186de-587e7b6f44225\"",
+      "last_modified": "Thu, 02 May 2019 13:36:00 GMT",
+      "content_length": "100062"
     },
     {
       "id": "ich-e2a",
@@ -2196,9 +2185,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"24b4a-587e81d98c138\"",
+      "last_modified": "Thu, 02 May 2019 14:04:42 GMT",
+      "content_length": "150346"
     },
     {
       "id": "ich-e2c-r2",
@@ -2224,9 +2213,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"c7c13-587e87ed548a0\"",
+      "last_modified": "Thu, 02 May 2019 14:31:53 GMT",
+      "content_length": "818195"
     },
     {
       "id": "ich-e2d",
@@ -2252,9 +2241,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"3416f-587e8aa40a78c\"",
+      "last_modified": "Thu, 02 May 2019 14:44:02 GMT",
+      "content_length": "213359"
     },
     {
       "id": "ich-e2e",
@@ -2280,9 +2269,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"35246-587e8af74ccbb\"",
+      "last_modified": "Thu, 02 May 2019 14:45:29 GMT",
+      "content_length": "217670"
     },
     {
       "id": "ich-e2f",
@@ -2308,9 +2297,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"5398b-587e8bd22e462\"",
+      "last_modified": "Thu, 02 May 2019 14:49:18 GMT",
+      "content_length": "342411"
     },
     {
       "id": "ich-e3",
@@ -2335,9 +2324,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"75e74-587e8c25822d5\"",
+      "last_modified": "Thu, 02 May 2019 14:50:46 GMT",
+      "content_length": "482932"
     },
     {
       "id": "ich-e4",
@@ -2362,9 +2351,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"240b7-587e8e8748192\"",
+      "last_modified": "Thu, 02 May 2019 15:01:25 GMT",
+      "content_length": "147639"
     },
     {
       "id": "ich-e5-r1",
@@ -2389,9 +2378,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"2ed31-587e8eba3c903\"",
+      "last_modified": "Thu, 02 May 2019 15:02:19 GMT",
+      "content_length": "191793"
     },
     {
       "id": "ich-e6-r3",
@@ -2417,9 +2406,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"18788d-6562d7cf406ae\"",
+      "last_modified": "Thu, 09 Jul 2026 13:20:30 GMT",
+      "content_length": "1603725"
     },
     {
       "id": "ich-e7",
@@ -2444,9 +2433,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"1d6e2-587e91de5f588\"",
+      "last_modified": "Thu, 02 May 2019 15:16:22 GMT",
+      "content_length": "120546"
     },
     {
       "id": "ich-e8-r1",
@@ -2472,9 +2461,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"619a5-5ebff1aa97151\"",
+      "last_modified": "Thu, 27 Oct 2022 07:29:40 GMT",
+      "content_length": "399781"
     },
     {
       "id": "ich-e9",
@@ -2499,9 +2488,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"472a5-587f6baef021d\"",
+      "last_modified": "Fri, 03 May 2019 07:30:51 GMT",
+      "content_length": "291493"
     },
     {
       "id": "ich-e9-r1",
@@ -2526,9 +2515,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"27375-598dd4851b399\"",
+      "last_modified": "Wed, 04 Dec 2019 09:17:32 GMT",
+      "content_length": "160629"
     },
     {
       "id": "ich-e10",
@@ -2553,9 +2542,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"4db6c-587f6cbb619cb\"",
+      "last_modified": "Fri, 03 May 2019 07:35:32 GMT",
+      "content_length": "318316"
     },
     {
       "id": "ich-e11-r1",
@@ -2580,9 +2569,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"3254a-58c4ee136fd7c\"",
+      "last_modified": "Thu, 27 Jun 2019 14:21:37 GMT",
+      "content_length": "206154"
     },
     {
       "id": "ich-e11a",
@@ -2607,9 +2596,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"a63b3-620314c7904d4\"",
+      "last_modified": "Wed, 21 Aug 2024 13:12:48 GMT",
+      "content_length": "680883"
     },
     {
       "id": "ich-e14",
@@ -2634,9 +2623,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"33312-587f6ea08ccae\"",
+      "last_modified": "Fri, 03 May 2019 07:44:01 GMT",
+      "content_length": "209682"
     },
     {
       "id": "ich-e15",
@@ -2661,9 +2650,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"239c7-587f6fe8f384f\"",
+      "last_modified": "Fri, 03 May 2019 07:49:46 GMT",
+      "content_length": "145863"
     },
     {
       "id": "ich-e17",
@@ -2688,9 +2677,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"b736e-58f6f5ab3e62b\"",
+      "last_modified": "Tue, 06 Aug 2019 09:21:49 GMT",
+      "content_length": "750446"
     },
     {
       "id": "ich-e18",
@@ -2715,9 +2704,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"1c9e5-587f71f42576e\"",
+      "last_modified": "Fri, 03 May 2019 07:58:54 GMT",
+      "content_length": "117221"
     },
     {
       "id": "ich-e19",
@@ -2742,9 +2731,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"33baf-5ea34a67fa297\"",
+      "last_modified": "Tue, 04 Oct 2022 12:32:16 GMT",
+      "content_length": "211887"
     },
     {
       "id": "ich-e20-step2",
@@ -2769,9 +2758,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"b90ae-639a82b379a3a\"",
+      "last_modified": "Fri, 11 Jul 2025 14:31:42 GMT",
+      "content_length": "757934"
     },
     {
       "id": "ich-m1",
@@ -2826,8 +2815,8 @@
       "last_checked": "2026-12-19",
       "link_status": "ok",
       "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "last_modified": "Sat, 19 Dec 2026 06:41:52 GMT",
+      "content_length": "39283"
     },
     {
       "id": "ich-m3-r2",
@@ -2853,9 +2842,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"39df9-587f746e49d6d\"",
+      "last_modified": "Fri, 03 May 2019 08:09:59 GMT",
+      "content_length": "237049"
     },
     {
       "id": "ich-m4-r4",
@@ -2880,9 +2869,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"41762-587f7895c1ee4\"",
+      "last_modified": "Fri, 03 May 2019 08:28:34 GMT",
+      "content_length": "268130"
     },
     {
       "id": "ich-m4q-r1",
@@ -2909,9 +2898,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"42ab3-587f79552bdfe\"",
+      "last_modified": "Fri, 03 May 2019 08:31:55 GMT",
+      "content_length": "273075"
     },
     {
       "id": "ich-m4s-r2",
@@ -2937,9 +2926,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"fd04f-587f7a5e37330\"",
+      "last_modified": "Fri, 03 May 2019 08:36:33 GMT",
+      "content_length": "1036367"
     },
     {
       "id": "ich-m4e-r2",
@@ -2965,9 +2954,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"84e95-587f7b2f4aceb\"",
+      "last_modified": "Fri, 03 May 2019 08:40:12 GMT",
+      "content_length": "544405"
     },
     {
       "id": "ich-m7-r2",
@@ -2994,9 +2983,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"891d3-5f8aac85d5c31\"",
+      "last_modified": "Thu, 06 Apr 2023 13:21:13 GMT",
+      "content_length": "561619"
     },
     {
       "id": "ich-m8",
@@ -3022,8 +3011,8 @@
       "last_checked": "2026-12-19",
       "link_status": "ok",
       "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "last_modified": "Sat, 19 Dec 2026 06:26:42 GMT",
+      "content_length": "41078"
     },
     {
       "id": "ich-m9",
@@ -3049,9 +3038,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"37717-598dd6296a425\"",
+      "last_modified": "Wed, 04 Dec 2019 09:24:52 GMT",
+      "content_length": "227095"
     },
     {
       "id": "ich-m10",
@@ -3078,9 +3067,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"b8072-5e0ec9c6e4ca9\"",
+      "last_modified": "Wed, 08 Jun 2022 09:48:44 GMT",
+      "content_length": "753778"
     },
     {
       "id": "ich-m11",
@@ -3105,9 +3094,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"47674-644a9d26c4eec\"",
+      "last_modified": "Fri, 28 Nov 2025 16:07:10 GMT",
+      "content_length": "292468"
     },
     {
       "id": "ich-m12",
@@ -3132,9 +3121,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"deb3e-61934ebe0bbb6\"",
+      "last_modified": "Fri, 24 May 2024 15:35:46 GMT",
+      "content_length": "912190"
     },
     {
       "id": "ich-m13a",
@@ -3160,9 +3149,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"8c9ea-61e89ec8100f7\"",
+      "last_modified": "Wed, 31 Jul 2024 12:06:27 GMT",
+      "content_length": "575978"
     },
     {
       "id": "ich-m13b-draft",
@@ -3188,9 +3177,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"b459f-63050503b91cc\"",
+      "last_modified": "Fri, 14 Mar 2025 16:56:01 GMT",
+      "content_length": "738719"
     },
     {
       "id": "ich-m14",
@@ -3216,9 +3205,9 @@
       ],
       "last_checked": "2026-12-19",
       "link_status": "ok",
-      "etag": null,
-      "last_modified": null,
-      "content_length": null
+      "etag": "\"ad99e-63e9a86c9c6a2\"",
+      "last_modified": "Fri, 12 Sep 2025 13:21:07 GMT",
+      "content_length": "711070"
     }
   ]
 }

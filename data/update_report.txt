@@ -1,12 +1,22 @@
 GMP 규제·가이드라인 통합 포털 - 자동 링크/개정 점검 리포트
-최종 점검일: 2026-12-19 (KST)
-총 검증 항목: 116건 (정상: 55건 / 변경 감지: 0건 / 확인 필요: 0건)
+최종 점검일: 2026-12-21 (KST)
+총 검증 항목: 116건 (정상: 105건 / 변경 감지: 0건 / 확인 필요: 11건)
 
 [1] 변경 감지 링크 (0건)
 - 없음
 
-[2] 수동 확인 필요 링크 (0건)
-- 없음
+[2] 수동 확인 필요 링크 (11건)
+- [법률] 약사법 | HTTP 404 | https://www.law.go.kr/법령/약사법
+- [총리령 제2174호] 의약품 등의 안전에 관한 규칙 (시행규칙) | HTTP 404 | https://www.law.go.kr/법령/의약품등의안전에관한규칙
+- [별표 1] [별표 1] 의약품 제조 및 품질관리기준 (KGMP) | HTTP 404 | https://www.law.go.kr/법령/의약품등의안전에관한규칙
+- [별표 1의2] [별표 1의2] 원료의약품 제조 및 품질관리기준 (API) | HTTP 404 | https://www.law.go.kr/법령/의약품등의안전에관한규칙/제48조
+- [별표 3] [별표 3] 생물학적제제 등 제조 및 품질관리기준 | HTTP 404 | https://www.law.go.kr/법령/의약품등의안전에관한규칙
+- [고시 제2024-87호] 의약품 제조 및 품질관리에 관한 규정 | HTTP 404 | https://www.law.go.kr/행정규칙/의약품제조및품질관리에관한규정
+- [식약처 고시] 의약품등의 안정성시험 기준 | HTTP 404 | https://www.law.go.kr/행정규칙/의약품등의안정성시험기준
+- [ICH Q3C(R9)] 잔류용매 가이드라인 | HTTP 404 | https://database.ich.org/sites/default/files/ICH_Q3C%28R9%29_Guideline_2024_0124.pdf
+- [ICH Q3D(R2)] 금속불순물 가이드라인 | HTTP 404 | https://database.ich.org/sites/default/files/ICH_Q3D-R2_Guideline_Step4_2022_0308.pdf
+- [ICH Q4B(R1)] 약전 시험법 국제조화 평가·권고 | HTTP 404 | https://database.ich.org/sites/default/files/ICH_Q4B%28R1%29_Guideline_Step4_2024_0605.pdf
+- [Q4B Annex 4B(R1)] 비무균제제 미생물한도시험 (특정 미생물) | HTTP 404 | https://database.ich.org/sites/default/files/Q4B%20Annex%204B%28R1%29%20Guideline.pdf
 
 [3] 신규 ICH PDF 후보 (0건)
 - 없음
